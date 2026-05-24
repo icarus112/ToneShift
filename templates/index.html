@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Translator</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <div class="header">
+
+        <div class="logo">
+            ToneShift
+        </div>
+
+        <div class="parts">
+            <button class="parts-btn">
+                    Cambridge Dictionary
+            </button>
+            <div class="divider"></div>
+            <button class="parts-btn">
+                    Check grammar
+            </button>
+            <div class="divider"></div>
+            <button class="parts-btn">
+                    Translate document
+            </button>
+            <div class="divider"></div>
+            <button class="parts-btn">
+                    AI assistant
+            </button>
+        </div>
+
+        <p class="subtitle">
+            MVP of translator
+        </p>
+
+    </div>
+
+    <div class="container">
+
+        <div class="box">
+        <div class="lang-bar" id="source-lang">
+            Russian
+        </div>
+
+            <textarea
+                id="input"
+                placeholder="Input text..."
+            ></textarea>
+
+        </div>
+
+        <div class="swap-wrapper">
+            <button id="swap-btn">
+                ⇄
+            </button>
+        </div>
+
+        <div class="box">
+        <div class="lang-bar" id="target-lang">
+            English
+        </div>
+            <textarea
+                id="result"
+                placeholder="Result will be there..."
+                readonly
+            ></textarea>
+
+    </div>
+
+    </div>
+
+    <div class="actions">
+        <button class="clear-btn" id="clear-btn">
+        Clear
+        </button>
+        <button class="translate-btn" id="translate">
+        Translate</button>
+        <button class="copy-btn" id="copy-btn">
+        Copy
+        </button>
+    </div>
+
+    <button id="menu-btn" class="menu-btn">
+    ☰
+</button>
+
+<div id="sidebar" class="sidebar">
+    <button id="close-sidebar" class="close-sidebar">×</button>
+
+    <h2>ToneShift</h2>
+
+    <a href="#">Translator</a>
+    <a href="#">Subscription management</a>
+    <a href="#">Account</a>
+    <a href="#">Partnerships</a>
+    <a href="#">Offers</a>
+</div>
+
+<div id="overlay" class="overlay"></div>
+
+        <script src="/static/script.js"></script>
+
+    </div>
+
+</body>
+</html>
