@@ -26,7 +26,6 @@ async def translate(data: TranslateRequest):
     if not data.text.strip():
         return {"error": "Empty text"}
     try:
-
         translated = GoogleTranslator(
             source=data.source,
             target=data.target,
